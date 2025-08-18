@@ -1,7 +1,6 @@
 'use client'
 import React, { useState } from 'react';
-import { Check } from 'lucide-react';
-
+import { Check, Star } from 'lucide-react';
 const PricingSection = () => {
   const [isYearly, setIsYearly] = useState(false);
 
@@ -92,25 +91,23 @@ const PricingSection = () => {
           {plans.map((plan, index) => (
             <div
               key={index}
-              className={`relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 ${
-                plan.popular ? 'ring-2 ring-orange-500' : ''
+              className={`relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:shadow-orange-500/45 transition-all duration-300 ring-2 ring-orange-200 ${
+                plan.popular ? 'shadow-[0px_24px_40px_0px_#FF5A1F40]' : ''
               }`}
             >
-              {/* Popular Badge */}
-              {plan.popular && (
-                <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                  <div className="bg-orange-500 text-white px-4 py-1 rounded-full text-sm font-medium flex items-center gap-1">
-                    <span className="text-xs">⭐</span>
-                    Popular
-                  </div>
-                </div>
-              )}
 
               {/* Plan Name */}
-              <h3 className="text-2xl font-bold text-orange-500 mb-6">
-                {plan.name}
-              </h3>
-
+              <div className='flex justify-between'>
+                <h3 className="text-2xl font-bold text-orange-500 mb-6">
+                  {plan.name}
+                </h3>
+                {plan.popular && (
+                  <div className="bg-orange-100 text-orange-500 px-4 py-1 rounded-sm text-sm font-medium flex items-center gap-1 self-start">
+                    <span><Star className="w-3 h-3 fill-orange-500 text-orange-500" /></span>
+                    Popular
+                  </div>
+                )}
+              </div>
               {/* Price */}
               <div className="mb-8">
                 <div className="flex items-baseline gap-1">
