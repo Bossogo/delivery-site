@@ -70,12 +70,12 @@ const HowItWorksSection = () => {
         </div>
       </div>
 
-      {/* Person Image */}
+      {/* Lady Image */}
       <div className="flex justify-center">
-        <div className="relative w-80 h-80 overflow-hidden">
+        <div className="relative w-80 h-80 overflow-hidden flex justify-end">
           <Image 
             src="/lady.png" 
-            alt="Delivery person in red uniform"
+            alt="Delivery lady in red uniform"
             width={300}
             height={400}
             className="object-cover"
@@ -83,10 +83,6 @@ const HowItWorksSection = () => {
           />
         </div>
       </div>
-
-      {/* Decorative elements */}
-      <div className="absolute top-20 right-10 w-20 h-20 bg-white/10 rounded-full blur-xl"></div>
-      <div className="absolute bottom-32 left-10 w-16 h-16 bg-white/10 rounded-full blur-lg"></div>
     </section>
   );
 };
