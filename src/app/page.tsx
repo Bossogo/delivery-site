@@ -41,7 +41,7 @@ export default function LandingPage() {
           </div>
         </div>
       </div>
-      <div className="bg-gray-100 py-10">
+      <div className="bg-gray-100 py-10" id="services">
         <div className="container mx-auto px-10">
           <h2 className="text-3xl font-bold text-gray-900 mb-6 md:text-center lg:text-left">Services</h2>
           <p className="text-lg text-gray-900 mb-4 text-wrap lg:w-1/3 md:w-full md:text-center lg:text-left">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc non tellus nullam ultrices netus mauris, phasellus.</p>

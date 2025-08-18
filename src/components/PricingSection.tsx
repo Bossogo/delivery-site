@@ -8,7 +8,7 @@ const PricingSection = () => {
     {
       name: "Basic",
       monthlyPrice: 49,
-      yearlyPrice: 39,
+      yearlyPrice: 550,
       features: [
         "Local delivery",
         "Local delivery", 
@@ -20,7 +20,7 @@ const PricingSection = () => {
     {
       name: "Pro",
       monthlyPrice: 99,
-      yearlyPrice: 79,
+      yearlyPrice: 990,
       features: [
         "Local delivery",
         "Local delivery",
@@ -33,7 +33,7 @@ const PricingSection = () => {
     {
       name: "Premium",
       monthlyPrice: 128,
-      yearlyPrice: 99,
+      yearlyPrice: 1188,
       features: [
         "Local delivery",
         "Local delivery",
@@ -47,9 +47,9 @@ const PricingSection = () => {
   ];
 
   return (
-    <section className="py-20 px-4 bg-gray-50">
+    <section className="py-20 px-4 bg-gray-50" id='pricing'>
       {/* Header */}
-      <div className="max-w-6xl mx-auto text-center mb-16">
+      <div className="max-w-6xl mx-auto text-center mb-8">
         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
           Price
         </h2>
@@ -60,7 +60,7 @@ const PricingSection = () => {
       </div>
 
       {/* Pricing Toggle */}
-      <div className="flex justify-center mb-16">
+      <div className="flex justify-center mb-8">
         <div className="bg-white rounded-full p-1 shadow-lg">
           <button
             onClick={() => setIsYearly(false)}
@@ -87,7 +87,7 @@ const PricingSection = () => {
 
       {/* Pricing Cards */}
       <div className="max-w-6xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-end">
           {plans.map((plan, index) => (
             <div
               key={index}
@@ -136,7 +136,7 @@ const PricingSection = () => {
               </ul>
 
               {/* CTA Button */}
-              <button className="w-full bg-gradient-to-r from-red-500 to-orange-500 text-white py-3 px-6 rounded-lg font-medium hover:from-red-600 hover:to-orange-600 transition-all duration-300 hover:scale-105">
+              <button className="w-full btn-gradient transition-transform duration-150 text-white py-3 px-6 rounded-lg font-medium hover:scale-105">
                 {plan.buttonText}
               </button>
             </div>

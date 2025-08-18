@@ -45,12 +45,12 @@ function GetStartedPage() {
   return (
     <section className='h-screen overflow-hidden bg-orange-600'>
         <div className='flex h-full'>
-            <div className='w-1/2 py-15 px-4 '>
+            <div className='lg:w-1/2 md:hidden py-15 px-4 lg:flex flex-col xl:justify-center lg:justify-between md:justify-between'>
                 <div className='mb-4'>
-                    <h2 className='text-4xl font-bold'>You order and We deliver</h2>
-                    <span className='text-4xl'>&gt;</span>
+                    <h2 className='lg:text-6xl xl:text-7xxl font-bold text-white'>You order and We deliver</h2>
+                    <div className="my-2 w-0 h-0 border-l-[100px] border-r-[100px] border-b-[32px] bg-transparent border-transparent border-b-white"></div>
                 </div>
-                <div className='w-lg'>
+                <div className='w-sm self-center'>
                     <Image
                         src='/house.png'
                         height={701}
@@ -59,14 +59,14 @@ function GetStartedPage() {
                     />
                 </div>
             </div>
-            <div className='bg-white w-1/2 py-15 px-4'>
-                <div className='flex flex-col'>
+            <div className='bg-white lg:w-1/2 md:w-full  py-15 px-4 rounded-l-4xl md:block lg:block flex-col justify-center xl:flex'>
+                <div className='flex flex-col '>
                     <h2 className="text-4xl font-bold text-gray-900 mb-6 text-center">Create Account</h2>
                     <div className='flex gap-x-10 justify-center'>
                         <button className='w-1/3 bg-gray-100 text-black py-3 px-6 rounded-lg font-medium transition-all duration-300 hover:scale-105 shadow-lg'>
                             Sign up with Google
                         </button>
-                        <button className='w-1/3 text-nowrap bg-gray-100 text-black py-3 px-6 rounded-lg font-medium transition-all duration-300 hover:scale-105 shadow-lg'
+                        <button className='w-1/3 md:text-wrap xl:text-nowrap g:text-nowrap bg-gray-100 text-black py-3 px-6 rounded-lg font-medium transition-all duration-300 hover:scale-105 shadow-lg'
                         >Sign up with Facebook</button>
                     </div>
                     <p className='font-black text-black text-center mt-6'>OR</p>

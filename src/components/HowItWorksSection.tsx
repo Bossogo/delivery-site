@@ -27,7 +27,7 @@ const HowItWorksSection = () => {
   ];
 
   return (
-    <section className="relative red-orange-gradient pt-20 px-4 overflow-hidden">
+    <section className="relative red-orange-gradient pt-20 px-4 overflow-hidden" id=''>
       {/* Header */}
       <div className="max-w-6xl mx-auto text-center mb-16">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
@@ -46,13 +46,13 @@ const HowItWorksSection = () => {
             <div key={index} className="flex items-center">
               <div className="flex flex-col items-center text-center relative">
                 {/* Step Circle */}
-                <div className="w-20 h-20 bg-orange-600 relative z-10 rounded-full flex items-center justify-center mb-6 shadow-lg hover:scale-105 transition-transform duration-300">
+                <div className="w-20 h-20 bg-[#FF5A1F] shadow-[0px_14px_40px_0px_#B43403] relative z-10 rounded-full flex items-center justify-center mb-6 hover:scale-105 transition-transform duration-300">
                   {step.icon}
                 </div>
 
                 {/* Step Content */}
                 <div className="max-w-xs">
-                  <h3 className="text-lg font-semibold text-white mb-2">
+                  <h3 className="text-sm font-semibold text-white mb-2">
                     {step.title}
                   </h3>
                   <p className="text-white/80 text-xs leading-relaxed">
@@ -62,7 +62,7 @@ const HowItWorksSection = () => {
                 
                 {/* Connecting Line - positioned absolutely to center on circle */}
                 {index < steps.length - 1 && (
-                  <div className="hidden lg:block z-0 absolute top-10 xl:left-44 xl:w-56 lg:left-40 lg:w-44 h-0.5 bg-orange-300"></div>
+                  <div className="hidden lg:block z-0 absolute top-10 xl:left-44 xl:w-56 lg:left-40 lg:w-44 h-0.5 bg-white"></div>
                 )}
               </div>
             </div>

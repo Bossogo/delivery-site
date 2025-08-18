@@ -50,7 +50,7 @@ const ContactSection = () => {
   ];
 
   return (
-    <section className="red-orange-gradient pt-20 px-4">
+    <section className="red-orange-gradient pt-20 px-4" id='contact'>
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">

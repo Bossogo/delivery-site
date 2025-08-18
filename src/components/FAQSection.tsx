@@ -33,7 +33,7 @@ const FAQSection = () => {
   };
 
   return (
-    <section className="py-20 px-4 bg-gray-50">
+    <section className="py-20 px-4 bg-gray-50" id='faq'>
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
