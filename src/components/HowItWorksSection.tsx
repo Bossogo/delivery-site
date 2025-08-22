@@ -62,7 +62,7 @@ const HowItWorksSection = () => {
                 
                 {/* Connecting Line - positioned absolutely to center on circle */}
                 {index < steps.length - 1 && (
-                  <div className="hidden lg:block z-0 absolute top-10 xl:left-44 xl:w-56 lg:left-40 lg:w-44 h-0.5 bg-white"></div>
+                  <div className="hidden lg:block z-0 absolute top-10 left-1/2 w-full h-0.5 bg-white"></div>
                 )}
               </div>
             </div>

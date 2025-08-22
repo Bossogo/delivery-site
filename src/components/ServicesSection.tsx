@@ -1,69 +1,78 @@
-import React from 'react';
-import Image from 'next/image';
+import Image from 'next/image'
+import React from 'react'
 
-const ServicesSection = () => {
-  const services = [
-    {
-      title: "Fast Sea Delivery",
-      subtitle: "Volutpat etiim sed urna nam ex ante.",
-      image: "/sea-delivery.jpg", 
-      alt: "Container ship for sea delivery"
-    },
-    {
-      title: "Fast Sea Delivery",
-      subtitle: "Volutpat etiim sed urna nam ex ante.",
-      image: "/air-delivery.jpg", 
-      alt: "Airplane for air delivery"
-    },
-    {
-      title: "Fast Sea Delivery",
-      subtitle: "Volutpat etiim sed urna nam ex ante.",
-      image: "/warehouse-delivery.jpg", 
-      alt: "Warehouse logistics"
-    }
-  ];
-
+function ServicesSection() {
   return (
-    <section className="py-20 px-4 bg-white">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map((service, index) => (
-            <div
-              key={index}
-              className="group relative overflow-hidden rounded-2xl h-64 hover:scale-105 transition-transform duration-300 cursor-pointer"
-            >
-              {/* Background Image */}
-              <div className="absolute inset-0">
+    <div className="bg-gray-100 py-15" id="services">
+        <div className="container mx-auto text-center md:text-left lg:px-10">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6 md:text-center lg:text-left">Services</h2>
+          <p className="text-lg text-gray-900 mb-4 text-wrap lg:w-1/3 md:w-full text-left md:text-center lg:text-left">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc non tellus nullam ultrices netus mauris, phasellus.</p>
+          <div className="flex flex-col-reverse mt-8 lg:mt-0 md:flex-col-reverse lg:flex-row">
+            <Image
+              src="/iphone.png"
+              alt="Iphone"
+              width={500}
+              height={500}
+              className="self-center md:self-center lg:self-start"
+            />
+            <div className="flex items-center flex-wrap gap-y-8 md:gap-y-0">
+              <div className="flex items-center text-center md:text-left md:items-start flex-col  md:flex-row flex-auto md:flex-1/2">
                 <Image
-                  src={service.image}
-                  alt={service.alt}
-                  fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-110"
+                  src="/services/street-del.png"
+                  alt="Street Delivery Icon"
+                  width={60}
+                  height={60}
+                  className="mr-0 lg:mr-4 w-20 h-20 md:w-20 md:h-20 lg:w-auto lg:h-auto"
                 />
+                <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">Street Delivery</h3>
+                <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
+                </div>
               </div>
-              
-              {/* Overlay Gradient */}
-              <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/70 via-black/20 to-transparent"
-                style={{background: 'linear-gradient(360deg, rgba(254, 150, 94, 0.8) 0%, rgba(193, 23, 23, 0.3) 100%)'}}></div>
-              
-              {/* Content */}
-              <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
-                <h3 className="text-xl font-bold mb-2 group-hover:text-orange-300 transition-colors duration-300">
-                  {service.title}
-                </h3>
-                <p className="text-white/90 text-sm leading-relaxed">
-                  {service.subtitle}
-                </p>
+              <div className="flex items-center text-center md:text-left md:items-start flex-col  md:flex-row flex-auto md:flex-1/2">
+                <Image
+                  src="/services/city-del.png"
+                  alt="City Delivery Icon"
+                  width={60}
+                  height={60}
+                  className="mr-0 lg:mr-4 w-20 h-20 md:w-20 md:h-20 lg:w-auto lg:h-auto"
+                />
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">City Delivery</h3>
+                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
+                </div>
               </div>
-              
-              {/* Hover Border Effect */}
-              <div className="absolute inset-0 border-2 border-transparent group-hover:border-orange-500/50 rounded-2xl transition-colors duration-300"></div>
+              <div className="flex items-center text-center md:text-left md:items-start flex-col  md:flex-row flex-auto md:flex-1/2">
+                <Image
+                  src="/services/tracking-app.png"
+                  alt="Tracking app Icon"
+                  width={60}
+                  height={60}
+                  className="mr-0 lg:mr-4 w-20 h-20 md:w-20 md:h-20 lg:w-auto lg:h-auto"
+                />
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Tracking Application</h3>
+                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
+                </div>
+              </div>
+              <div className="flex items-center text-center md:text-left md:items-start flex-col  md:flex-row flex-auto md:flex-1/2">
+                <Image
+                  src="/services/packaging.png"
+                  alt="Packaging Icon"
+                  width={60}
+                  height={60}
+                  className="mr-0 lg:mr-4 w-20 h-20 md:w-20 md:h-20 lg:w-auto lg:h-auto"
+                />
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Packaging</h3>
+                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
+                </div>
+              </div>
             </div>
-          ))}
+          </div>
         </div>
       </div>
-    </section>
-  );
-};
+  )
+}
 
-export default ServicesSection;
+export default ServicesSection

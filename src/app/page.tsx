@@ -6,114 +6,19 @@ import ContactSection from "@/components/ContactSection";
 import NavigationBar from "@/components/NavigationBar";
 
 import Image from "next/image";
-import Link from "next/link";
-import { Contact } from "lucide-react";
+import HeroSection from "@/components/HeroSection";
+import ServiceCardsSection from "@/components/ServiceCardsSection";
+import ServicesCarousel from "@/components/ServicesCarousel";
 
 export default function LandingPage() {
   return (
-    <section className="min-h-screen bg-white">
+    <section className="min-h-screen max-w-screen overflow-hidden bg-white">
       <NavigationBar />
-      <div className="flex">
-        <div className="lg:w-1/2 md:w-full  flex flex-col items-start justify-between p-10 bg-transparent text-black">
-        
-          <div className="flex flex-col items-start justify-center h-full">
-            <h1 className="text-4xl font-bold mb-4">The 
-              <span className="text-orange-500"> fastest than light</span> delivery other system to you next customers
-              </h1>
-            <p className="text-lg mb-8 text-gray-500">It is easy to register your compani and then we will do all delivery stuff for you very fast.</p>
-            <Link href="/get-started" className="bg-linear-90 from-red-400 to-orange-300 text-white px-6 py-3 rounded-lg">
-              Register you Company Now
-            </Link>
-          </div>
-        </div>
-
-        <div className="w-1/2 relative md:hidden lg:flex justify-end hero-gradient pt-10 pe-10 ">
-          <div className="flex flex-col items-end justify-between h-full pt-10">
-            <div className="relative w-full h-full">
-              <Image
-              src="/hero-image.png"
-              alt="Hero Image"
-              width={747}
-              height={703}
-              className="object-contain -ml-50 md:-ml-40 lg:-ml-20"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-      <div className="bg-gray-100 py-10" id="services">
-        <div className="container mx-auto px-10">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6 md:text-center lg:text-left">Services</h2>
-          <p className="text-lg text-gray-900 mb-4 text-wrap lg:w-1/3 md:w-full md:text-center lg:text-left">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc non tellus nullam ultrices netus mauris, phasellus.</p>
-          <div className="flex md:flex-col lg:flex-row">
-            <Image
-              src="/iphone.png"
-              alt="Iphone"
-              width={500}
-              height={500}
-              className="md:self-center lg:self-start"
-            />
-            <div className="flex items-center flex-wrap gap-y-0">
-              <div className="flex items-start flex-1/2">
-                <Image
-                  src="/services/street-del.png"
-                  alt="Street Delivery Icon"
-                  width={60}
-                  height={60}
-                  className="mr-4"
-                />
-                <div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">Street Delivery</h3>
-                <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
-                </div>
-              </div>
-              <div className="flex items-start flex-1/2">
-                <Image
-                  src="/services/city-del.png"
-                  alt="City Delivery Icon"
-                  width={60}
-                  height={60}
-                  className="mr-4"
-                />
-                <div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">City Delivery</h3>
-                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
-                </div>
-              </div>
-              <div className="flex items-start flex-1/2">
-                <Image
-                  src="/services/tracking-app.png"
-                  alt="Tracking app Icon"
-                  width={60}
-                  height={60}
-                  className="mr-4"
-                />
-                <div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Tracking Application</h3>
-                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
-                </div>
-              </div>
-              <div className="flex items-start flex-1/2">
-                <Image
-                  src="/services/packaging.png"
-                  alt="Packaging Icon"
-                  width={60}
-                  height={60}
-                  className="mr-4"
-                />
-                <div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Packaging</h3>
-                  <p className="text-lg text-gray-700 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultrices faucibus quis viverra facilisis pulvinar diam.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      
+      <HeroSection />
+      <ServicesSection />
       <HowItWorksSection />
       <PricingSection />
-      <ServicesSection />
+      <ServiceCardsSection />
       <FAQSection />
       <ContactSection />
       <div className="bg-gradient-to-r from-red-700 to-red-600 -mx-4 px-4 py-4">
